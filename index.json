@@ -1,6 +1,17 @@
 {
   "daily_reports": [
     {
+      "date": "2026-12-08",
+      "file": "daily/2026-12-08.json",
+      "stats": {
+        "total_fetched": 263,
+        "after_filter": 150,
+        "final_count": 30,
+        "short_news": 30,
+        "long_articles": 0
+      }
+    },
+    {
       "date": "2026-12-07",
       "file": "daily/2026-12-07.json",
       "stats": {
@@ -3482,8 +3493,18 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-07T03:43:03.078Z",
+  "lastUpdated": "2026-12-08T07:20:18.059Z",
   "reports": [
+    {
+      "date": "2026-12-08",
+      "stats": {
+        "total_fetched": 263,
+        "after_filter": 150,
+        "final_count": 30,
+        "short_news": 30,
+        "long_articles": 0
+      }
+    },
     {
       "date": "2026-12-07",
       "stats": {
