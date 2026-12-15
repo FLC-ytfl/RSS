@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-15",
+  "stats": {
+    "total_fetched": 270,
+    "after_filter": 150,
+    "final_count": 30,
+    "short_news": 28,
+    "long_articles": 2
+  },
+  "sections": {
+    "short_news": [
+      {
+        "type": "short_news",
+        "title": "Discrete logarithm for fields with odd characteristic",
+        "summary": "Yesterday a paper came out with a new algorithm for solving the discrete logarithm problem over fields with 2n elements. Today a paper came out with a new algorithm for fields with pn elements where p is prime. Said anot...",
+        "url": "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/",
+        "source": "John D. Cook",
+        "tags": [
+          "AI/ML",
+          "Mobile",
+          "Algorithms"
+        ],
+        "published_at": "Tue, 15 Dec 2026 15:46:16 +0000",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "New sphere packing result",
+        "summary": "Optimal lattice sphere packings are known for dimensions 1 through 8 and in dimension 24, but in some dimensions it is unknown whether an irregular (i.e. non-lattice) packing can do better. A new paper by Kevin Li claims...",
+        "url": "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
+        "source": "John D. Cook",
+        "tags": [
+          "AI/ML",
+          "Mobile"
+        ],
+        "published_at": "Tue, 15 Dec 2026 15:03:44 +0000",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Major Generalization of Fermat’s Theorem",
+        "summary": "Let x, y, and z be positive integers and i, j, and k be integers ≥ 3. then if xi + yj = zk then x, y, and z have a common prime factor. This is Theorem 1.1 of a paper published yesterday by OpenAI, proving what was forme...",
+        "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
+        "source": "John D. Cook",
+        "tags": [
+          "AI/ML",
+          "Systems",
+          "Database"
+        ],
+        "published_at": "Tue, 15 Dec 2026 14:38:31 +0000",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "New discrete logarithm algorithm",
+        "summary": "There’s a new algorithm for solving the discrete logarithm problem, but in a context that is no threat to cryptography. The paper is available here. The algorithm solves the discrete logarithm in the multiplicative group...",
+        "url": "https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/",
+        "source": "John D. Cook",
+        "tags": [
+          "Algorithms",
+          "AI/ML",
+          "Mobile"
+        ],
+        "published_at": "Tue, 15 Dec 2026 02:00:05 +0000",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Xerox sues Apple for $150 million, December 1989",
+        "summary": "When Steve Jobs confronted Bill Gates in 1983 about Microsoft copying Apple’s GUI, Gates reportedly said the way he saw it, they had a rich neighbor named Xerox, and when he broke in to steal Xerox’s TV set, he found The...",
+        "url": "https://dfarq.homeip.net/xerox-sues-apple-for-150-million-december-1989/?utm_source=rss&utm_medium=rss&utm_campaign=xerox-sues-apple-for-150-million-december-1989",
+        "source": "The Silicon Underground",
+        "tags": [
+          "AI/ML",
+          "Systems",
+          "Mobile"
+        ],
+        "published_at": "Tue, 15 Dec 2026 12:00:15 +0000",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+        "summary": "These are genuinely unprecedented times. We're presently at a rate of breaches we've not seen before, and Australia has undoubtedly been hardest hit. Not deliberately - there's no \"let's target Australia\" agreement betwe...",
+        "url": "https://www.troyhunt.com/weekly-update-534/",
+        "source": "Troy Hunt",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "Tue, 15 Dec 2026 13:15:56 GMT",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Superlinear Returns",
+        "summary": "",
+        "url": "http://www.paulgraham.com/superlinear.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "How to Do Great Work",
+        "summary": "",
+        "url": "http://www.paulgraham.com/greatwork.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "How to Get New Ideas",
+        "summary": "",
+        "url": "http://www.paulgraham.com/getideas.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "The Need to Read",
+        "summary": "",
+        "url": "http://www.paulgraham.com/read.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "What You (Want to)* Want",
+        "summary": "",
+        "url": "http://www.paulgraham.com/want.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Alien Truth",
+        "summary": "",
+        "url": "http://www.paulgraham.com/alien.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "What I've Learned from Users",
+        "summary": "",
+        "url": "http://www.paulgraham.com/users.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Putting Ideas into Words",
+        "summary": "",
+        "url": "http://www.paulgraham.com/words.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Is There Such a Thing as Good Taste?",
+        "summary": "",
+        "url": "http://www.paulgraham.com/goodtaste.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Beyond Smart",
+        "summary": "",
+        "url": "http://www.paulgraham.com/smart.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Weird Languages",
+        "summary": "",
+        "url": "http://www.paulgraham.com/weird.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "How to Work Hard",
+        "summary": "",
+        "url": "http://www.paulgraham.com/hwh.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "A Project of One's Own",
+        "summary": "",
+        "url": "http://www.paulgraham.com/own.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Fierce Nerds",
+        "summary": "",
+        "url": "http://www.paulgraham.com/fn.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Crazy New Ideas",
+        "summary": "",
+        "url": "http://www.paulgraham.com/newideas.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "An NFT That Saves Lives",
+        "summary": "",
+        "url": "http://www.paulgraham.com/nft.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "The Real Reason to End the Death Penalty",
+        "summary": "",
+        "url": "http://www.paulgraham.com/real.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "How People Get Rich Now",
+        "summary": "",
+        "url": "http://www.paulgraham.com/richnow.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Write Simply",
+        "summary": "",
+        "url": "http://www.paulgraham.com/simply.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Donate Unrestricted",
+        "summary": "",
+        "url": "http://www.paulgraham.com/donate.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Web Dev"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "What I Worked On",
+        "summary": "",
+        "url": "http://www.paulgraham.com/worked.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      },
+      {
+        "type": "short_news",
+        "title": "Earnestness",
+        "summary": "",
+        "url": "http://www.paulgraham.com/earnest.html",
+        "source": "Paul Graham: Essays",
+        "tags": [
+          "Other"
+        ],
+        "published_at": "2026-12-15T15:50:47.778Z",
+        "translated_title": null,
+        "translated_summary": null
+      }
+    ],
+    "long_articles": [
+      {
+        "type": "article",
+        "title": "By the Way, Those Siri AI By-the-Way’s Suck",
+        "summary": "[Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-upd",
+        "content": "[Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/)\n\nApple Newsroom:\n\n> The more conversational, capable, and personal Siri AI can help\n> with complex tasks and queries across Apple apps, including\n> Calendar, Messages, Mail, Safari, Photos, Notes, Maps, Weather,\n> Health, and more. Users can ask Siri to organize photos from a\n> recent trip or stay on top of their inbox. For example, users can\n> say, “Hey Siri, organize all my photos from Mexico into a new\n> album titled Girls Trip,” or “Siri, move all of the emails from my\n> son’s school from the past two weeks into the Family folder.”\n\nI’ve been saying for a long time that the biggest problem Apple has with Siri is that it’s been around for so long in far less capable form that users just don’t expect to be able to do things like this. I pay attention to this professionally and I have to say it never occurred to me to try getting Siri to organize a batch of photos into an album. But, on the other hand, photos from a trip are usually chronologically contiguous, so selecting them manually and dragging them to a new album — the old fashioned way — doesn’t strike me as more of a chore than asking Siri to do it. So I’m not sure how compelling these hypothetical examples are.\n\n> Users can more easily access and understand certain health\n> insights, like their average sleep score or step count, just by\n> asking Siri. To protect the privacy of users, Apple Intelligence\n> and Siri AI use on-device processing and Private Cloud Compute.\n> With these forms of processing for recognized Health app queries,\n> users’ personal data is not stored or made accessible to anyone,\n> not even Apple.\n\nIt never occurred to me to try this. In my [previous post today](https://daringfireball.net/linked/2026/12/14/apple-273-os-updates), I wrote about Health’s sleep scores. I wanted to cite a typical hypothetical sleep score, so I figured I’d use my own average. On an iPhone Duo running 27.3 (last week’s RC, not today’s official release), here’s how that went, typing in the Siri app:\n\n> **Me:** What’s my average sleep score?\n\n> \n> [At this point, the Siri app asked for access to my Health data. I\n> granted it.]\n\n> \n> **Siri:** *I couldn’t find any sleep score data in your health\n> records.*\n\n> \n> *By the way, I’m an assistant powered by Al and may make mistakes.\n> Always verify important details.*\n\n> \n> **Me:** Look again.\n\n> \n> **Siri:** *Your average sleep score is 85.5.*\n\n> \n> *Across 213 nights recorded this year, your sleep duration\n> averaged 7.55 hours asleep and 7.89 hours in bed.*\n\nI’m guessing that the first answer failed because it needed to prompt for permission to access Health data. But the prompt — and my granting of permission — happened before that “I couldn’t find any sleep score data” answer. And all I did to make it work was type “Look again”.\n\n★ *Monday, 14 December 2026*\n\n  var _gaq = _gaq || [];\n  _gaq.push(['_setAccount', 'UA-593949-1']);\n  _gaq.push (['_gat._anonymizeIp']);\n  _gaq.push(['_trackPageview']);\n  (function() {\n\tvar ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;\n\tga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';\n\tvar s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);\n  })();\n\n -->\n\n(function () {\n\tvar ma = document.createElement('script');\n\tma.type = 'text/javascript';\n\tma.src = '/mint/?js';\n\tma.async = true;\n\tvar s = document.getElementsByTagName('script')[0];\n\ts.parentNode.insertBefore(ma, s);\n})();\n\n-->",
+        "url": "https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates",
+        "source": "Daring Fireball",
+        "tags": [
+          "Systems",
+          "AI/ML",
+          "Security"
+        ],
+        "published_at": "2026-12-15T01:05:24.000Z",
+        "reading_time": 3,
+        "translated_title": null,
+        "translated_summary": null,
+        "translated_content": null
+      },
+      {
+        "type": "article",
+        "title": "[Sponsor] WorkOS: Give AI Agents Their Own Identity",
+        "summary": "## Make your app agent ready.\n\nDecide which agents can connect, what they can do, and who stays in control. These are the capabilities your app needs to be accessible for agents.\n\n- \n### Give agents i",
+        "content": "## Make your app agent ready.\n\nDecide which agents can connect, what they can do, and who stays in control. These are the capabilities your app needs to be accessible for agents.\n\n- \n### Give agents identities of their own\n\nGive each agent a stable identity and identify who it acts for, when on behalf of a user. Manage its access and track its activity.\n\n- \n### Issue short-lived tokens with agent context\n\nDistinguish agent tokens from user tokens. Limit their resources, permissions, and lifetime to what the task requires.\n\n- \n### Control which agents can register\n\nEvaluate and block untrusted agents before they reach users’ consent screens.\n\n[Get your agent verified by WorkOS](#get-verified)\n\n- \n### Give enterprise admins authority\n\nEnsure admins can monitor and control agent access to their resources, like they already handle for user access.\n\n- \n### Monitor activity and revoke access on demand\n\nLog each agent’s requests, authority, and authorization decisions. Let users and admins set access duration and revoke grants or credentials.\n\n- \n### Connect to services without exposing their credentials\n\nKeep long-lived credentials out of the agent’s runtime. Where supported, use authentication without shared secrets, like federation.\n\n## Agent auth is a moving target.\n\nNew protocols and evolving standards make it hard to know what your app needs to support. Understand how the pieces fit together, from discovery and registration to authorization and revocation.\n\n- [Discovery](#job-discovery)\n- [Registration](#job-registration)\n- [Authentication](#job-authentication)\n- [Request verification](#job-verification)\n- [Authority](#job-authority)\n- [Lifecycle](#job-lifecycle)\n\nAuthenticationHow do agents prove who they are?\n\nPrefer forms of authentication that don’t require a long-lived shared secret. Where possible, choose from signed JWT client assertions, workload authorization grants, workload identity federation, and mutual TLS.\n\n- Client authentication [RFC 6749 §2.3](https://www.rfc-editor.org/rfc/rfc6749.html#section-2.3)\n- JWT client authentication (private_key_jwt) [RFC 7523 §2.2](https://www.rfc-editor.org/rfc/rfc7523.html#section-2.2)\n- Workload identity [SPIFFE](https://github.com/spiffe/spiffe/blob/main/standards/SPIFFE.md)\n- mTLS client authentication [RFC 8705](https://www.rfc-editor.org/rfc/rfc8705.html)\n- Token exchange [RFC 8693](https://www.rfc-editor.org/rfc/rfc8693.html)\n- Workload Authorization Grant (WAG) [draft-carleton-workload-authz-grant](https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant)\n\nRequest verificationHow does the app validate an incoming request?\n\nValidate access tokens and, where supported, verify sender proofs to block invalid tokens and prevent attackers from using stolen ones.\n\n- Bearer tokens [RFC 6750](https://www.rfc-editor.org/rfc/rfc6750.html)\n- JWKS [RFC 7517](https://www.rfc-editor.org/rfc/rfc7517.html)\n- JWT access tokens [RFC 9068](https://www.rfc-editor.org/rfc/rfc9068.html)\n- Introspection [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html)\n- DPoP [RFC 9449](https://www.rfc-editor.org/rfc/rfc9449.html)\n- HTTP Message Signatures / Web Bot Auth [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html)\n- Session JWT (Poppy-Session header) [Poppy 1.0 §5.2](https://personalagentprotocol.org/docs/1.0/spec#session-header)\n- mTLS, certificate-bound tokens [RFC 8705](https://www.rfc-editor.org/rfc/rfc8705.html)\n- JWT introspection [RFC 9701](https://www.rfc-editor.org/rfc/rfc9701.html)\n\nLifecycleHow long does access last, and how is it monitored and revoked?\n\nSet grant and token lifetimes and renewal rules, log agent activity, and let users and admins revoke grants and credentials.\n\n- Refresh tokens [RFC 6749](https://www.rfc-editor.org/rfc/rfc6749.html)\n- Revocation [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html)\n- Introspection [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html)\n- Security events [RFC 8417](https://www.rfc-editor.org/rfc/rfc8417.html) / [RFC 8935](https://www.rfc-editor.org/rfc/rfc8935.html)\n- JWT introspection [RFC 9701](https://www.rfc-editor.org/rfc/rfc9701.html)\n\n[Recommended reading\n\n### Agent auth explained: The standards behind AI agent access\n\nAn overview of the standards landscape, from discovery and registration through to lifecycle.\n\nRead the article\n\n](https://workos.com/blog/agent-auth-explained-ai-agent-standards)Introducing WorkOS Agent Auth\n\n## One front door for agents.\n\nWorkOS Agent Auth handles every way agents connect to your app. You decide which agents get in and what they can do.\n\n## Get your agent verified.\n\nSubmit your agent for WorkOS verification and build a trusted agent reputation.\n\n### Before you submit\n\nHost your Client ID Metadata Document on a domain associated with your agent. If your agent can protect a private key, send `private_key_jwt` client assertions to supportive servers, and advertise the public key in your CIMD to establish trust.",
+        "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+        "source": "Daring Fireball",
+        "tags": [
+          "Security",
+          "Web Dev",
+          "Systems"
+        ],
+        "published_at": "2026-12-15T01:14:14.000Z",
+        "reading_time": 4,
+        "translated_title": null,
+        "translated_summary": null,
+        "translated_content": null
+      }
+    ]
+  },
+  "highlights": [
+    "By the Way, Those Siri AI By-the-Way’s Suck - [Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates...",
+    "[Sponsor] WorkOS: Give AI Agents Their Own Identity - ## Make your app agent ready. Decide which agents can connect, what they can do, and who s..."
+  ],
+  "wordcloud": [
+    {
+      "word": "discrete",
+      "count": 5
+    },
+    {
+      "word": "logarithm",
+      "count": 5
+    },
+    {
+      "word": "paper",
+      "count": 5
+    },
+    {
+      "word": "algorithm",
+      "count": 5
+    },
+    {
+      "word": "apple",
+      "count": 5
+    },
+    {
+      "word": "agents",
+      "count": 4
+    },
+    {
+      "word": "fields",
+      "count": 3
+    },
+    {
+      "word": "xerox",
+      "count": 3
+    },
+    {
+      "word": "ideas",
+      "count": 3
+    },
+    {
+      "word": "ai",
+      "count": 3
+    },
+    {
+      "word": "yesterday",
+      "count": 2
+    },
+    {
+      "word": "solving",
+      "count": 2
+    },
+    {
+      "word": "problem",
+      "count": 2
+    },
+    {
+      "word": "elements",
+      "count": 2
+    },
+    {
+      "word": "prime",
+      "count": 2
+    },
+    {
+      "word": "sphere",
+      "count": 2
+    },
+    {
+      "word": "packing",
+      "count": 2
+    },
+    {
+      "word": "dimensions",
+      "count": 2
+    },
+    {
+      "word": "theorem",
+      "count": 2
+    },
+    {
+      "word": "integers",
+      "count": 2
+    },
+    {
+      "word": "gates",
+      "count": 2
+    },
+    {
+      "word": "rich",
+      "count": 2
+    },
+    {
+      "word": "breaches",
+      "count": 2
+    },
+    {
+      "word": "australia",
+      "count": 2
+    },
+    {
+      "word": "work",
+      "count": 2
+    },
+    {
+      "word": "want",
+      "count": 2
+    },
+    {
+      "word": "siri",
+      "count": 2
+    },
+    {
+      "word": "newsroom",
+      "count": 2
+    },
+    {
+      "word": "give",
+      "count": 2
+    },
+    {
+      "word": "app",
+      "count": 2
+    }
+  ]
+}
